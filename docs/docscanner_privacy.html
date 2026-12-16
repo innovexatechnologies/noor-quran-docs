@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DocScanner (DocVault)</title>
+  <style>
+    :root {
+      --bg: #fdfdff;
+      --surface: #ffffff;
+      --text: #111318;
+      --muted: #626b80;
+      --primary: #7c4dff;
+      --primary-soft: rgba(124, 77, 255, 0.08);
+      --border: #e5e7ef;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #050a1f;
+        --surface: #11162f;
+        --text: #f8f9ff;
+        --muted: #aab1c8;
+        --primary: #9e7bff;
+        --primary-soft: rgba(158, 123, 255, 0.14);
+        --border: #252b48;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .header-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-soft);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--primary-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header-card">
+      <div class="badge">Privacy Policy</div>
+      <h1>DocScanner (DocVault)</h1>
+      <p class="meta">
+        <strong>Developer:</strong> Innovexa Technologies &nbsp;•&nbsp;
+        <strong>Package ID:</strong> <code>com.innovexa.doc_vault</code> &nbsp;•&nbsp;
+        <strong>Effective Date:</strong> December 16, 2026
+      </p>
+    </div>
+
+    <section>
+      <h2>1. Overview &amp; Our Privacy Commitment</h2>
+      <p>
+        Innovexa Technologies built <strong>DocScanner</strong> (package <code>com.innovexa.doc_vault</code>)
+        as an offline-first document scanning, image-to-document conversion, and QR/barcode scanning utility.
+        Your privacy is central to our design: we do <strong>not</strong> require user accounts, we do
+        <strong>not</strong> run advertising SDKs or behavioral tracking, and we do <strong>not</strong> upload
+        your scanned documents, photos, or QR/barcode data to our servers.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data Processing on Your Device</h2>
+      <p>All core document operations happen locally on your Android device:</p>
+      <ul>
+        <li><strong>Document Scanning &amp; Image Editing:</strong> Camera captures, gallery imports, auto-crop, manual
+          crop, rotation, filters, and text overlays are processed locally on your device.</li>
+        <li><strong>Document Conversion (PDF, DOCX, PPTX):</strong> PDF, Word (DOCX), and PowerPoint (PPTX) files are
+          generated locally and stored inside your app documents directory or folders you explicitly choose when
+          saving/exporting.</li>
+        <li><strong>External Document Viewing:</strong> PDF, DOC, DOCX, PPT, and PPTX files you open from other apps are
+          read locally on-device.</li>
+        <li><strong>OCR &amp; QR/Barcode Scanning:</strong> Text recognition and QR/barcode decoding run locally using
+          on-device vision libraries (Google ML Kit / Mobile Scanner).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Information We Do Not Collect</h2>
+      <p>We do <strong>not</strong> collect, store, rent, or sell:</p>
+      <ul>
+        <li>Personal identifiers (name, email address, phone number, or account credentials).</li>
+        <li>Your photos, scanned pages, generated PDF/DOCX/PPTX documents, or QR/barcode scan history on remote servers.
+        </li>
+        <li>Precise or approximate GPS location data.</li>
+        <li>Third-party advertising IDs or cross-app tracking profiles.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. App Permissions &amp; Why We Request Them</h2>
+      <ul>
+        <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly to capture document pages
+          and scan QR codes or barcodes when you open the camera or code scanner.</li>
+        <li><strong>Photos &amp; Storage (<code>READ_MEDIA_IMAGES</code>, <code>READ_EXTERNAL_STORAGE</code>,
+            <code>WRITE_EXTERNAL_STORAGE</code> up to Android 12):</strong> Used to import images from your gallery,
+          open external documents, and save generated PDF/DOCX/PPTX files to your device.</li>
+        <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Used only when you explicitly choose
+          to open a scanned URL or search QR content in your browser, or when Google Play Services downloads on-device
+          ML Kit barcode/text recognition components.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Third-Party Services &amp; User-Initiated Sharing</h2>
+      <p>
+        DocScanner uses standard Google Play Services / ML Kit libraries for on-device barcode and text recognition.
+        When Play Services downloads an on-device vision module, standard Google Play Services policies apply
+        (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy
+          Policy</a>).
+      </p>
+      <p>
+        If you tap <strong>Share</strong>, <strong>Open Website</strong>, <strong>Call</strong>, <strong>Send
+          Email</strong>,
+        or <strong>Search</strong>, Android hands the selected file or scanned text to the third-party app you choose
+        (such as your browser, email client, or messaging app). That action is completely under your control.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        Because files and metadata are stored locally on your device, you maintain full control over retention.
+        You can delete individual documents inside the <strong>All Files</strong> tab at any time, or remove all
+        app-stored documents and metadata by clearing app storage or uninstalling DocScanner.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        DocScanner does not knowingly collect personal information from children under 13 (or the applicable age of
+        digital consent in your jurisdiction). All processing remains local on the user's device.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updated
+        version will be posted on this page with an updated Effective Date.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions or requests regarding this Privacy Policy or DocScanner, please contact Innovexa
+        Technologies:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Innovexa Technologies</li>
+        <li><strong>Support Email:</strong> <code>innovexa.technologies01@gmail.com</code> <em>(Update with your
+            official support email before publishing)</em></li>
+      </ul>
+    </section>
+
+    <div class="footer">
+      &copy; 2026 Innovexa Technologies. All rights reserved.
+    </div>
+  </div>
+</body>
+
+</html>
