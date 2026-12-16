@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete Account | Expense Mate</title>
+<meta name="description" content="How to permanently delete your Expense Mate account and associated data.">
+<style>
+:root{
+  --green:#2E7D32; --green-d:#1B5E20; --tint:rgba(46,125,50,.10);
+  --bg:#F5F5F5; --card:#fff; --text:#212121; --muted:#757575;
+  --border:rgba(0,0,0,.06); --danger:#E53935; --danger-tint:rgba(229,57,53,.08);
+  --shadow:0 6px 24px rgba(16,40,24,.07);
+}
+:root[data-theme="dark"]{
+  --green:#81C784; --green-d:#2E7D32; --tint:rgba(129,199,132,.14);
+  --bg:#000; --card:#121212; --text:#F2F2F2; --muted:#9E9E9E;
+  --border:#262626; --danger:#FF665E; --danger-tint:rgba(255,102,94,.12);
+  --shadow:0 6px 24px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{min-width:320px;margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;transition:background .25s,color .25s}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.bar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--border)}
+.bar-in{max-width:980px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
+.logo{width:38px;height:38px;border-radius:11px;background:var(--green);display:grid;place-items:center;flex:none}
+.logo svg{width:22px;height:22px;fill:#fff}
+.brand{font-weight:700;font-size:17px;line-height:1.2}.brand small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+.sp{flex:1}
+.btn{border:1px solid var(--border);background:var(--bg);color:var(--text);border-radius:10px;width:40px;height:40px;cursor:pointer;display:grid;place-items:center;font-size:18px}
+.wrap{max-width:980px;margin:auto;padding:38px 20px 56px}
+.hero{margin-bottom:20px}
+.pill{display:inline-block;background:var(--tint);color:var(--green);font-weight:600;font-size:12.5px;padding:5px 13px;border-radius:99px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:14px 0 8px}
+.lead{color:var(--muted);max-width:720px;margin:0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:30px clamp(20px,4vw,42px);box-shadow:var(--shadow)}
+.warning{background:var(--danger-tint);border-left:4px solid var(--danger);border-radius:12px;padding:14px 16px;margin:18px 0;color:var(--text)}
+h2{font-size:21px;margin:26px 0 9px}h2:first-child{margin-top:0}
+p{margin:8px 0}ol,ul{margin:8px 0;padding-left:22px}li{margin:7px 0}li::marker{color:var(--green)}
+.action{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;border-radius:12px;padding:12px 18px;background:var(--danger);color:#fff;font-weight:700}
+.action:hover{text-decoration:none;filter:brightness(.96)}
+.details{display:grid;gap:10px;margin-top:12px}
+.detail{display:flex;gap:11px;align-items:flex-start;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:12px 14px}
+.detail b{display:block}.detail span{display:block;color:var(--muted);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px;border-top:1px solid var(--border);padding-top:18px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 36px}
+@media (max-width:600px){
+  .bar-in{padding:10px 16px}.wrap{padding:28px 16px 40px}.card{padding:24px 18px;border-radius:16px}
+  .action{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 7H5a1 1 0 0 1 0-2h14V3H5a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h16a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1Zm-3 8a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg></div>
+    <div class="brand"><span data-bind="appName">Expense Mate</span><small>Account Deletion</small></div>
+    <div class="sp"></div>
+    <button class="btn" id="theme" aria-label="Toggle light or dark theme" title="Toggle theme"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="pill">Expense Mate Account</span>
+    <h1>Delete your account</h1>
+    <p class="lead">Use this page to permanently delete your Expense Mate account and associated app data.</p>
+  </section>
+
+  <article class="card">
+    <div class="warning"><b>This action is permanent.</b> After deletion, your account and associated data cannot be recovered.</div>
+
+    <h2>Delete from the Expense Mate app</h2>
+    <ol>
+      <li>Open Expense Mate and sign in to the account you want to delete.</li>
+      <li>Open <b>Settings</b>, then select <b>Delete Account</b>.</li>
+      <li>Review the deletion confirmation and confirm.</li>
+    </ol>
+
+    <h2>Data that will be deleted</h2>
+    <div class="details">
+      <div class="detail"><b>Account data</b><span>Your profile name, optional profile picture, email-linked account, authentication session and account settings.</span></div>
+      <div class="detail"><b>Financial records</b><span>Transactions, categories, wallets, balances, budgets, goals, bills, reminders and Udhaar (credit/loan) records.</span></div>
+      <div class="detail"><b>Committee records</b><span>Digital Committee details and member records stored with your account.</span></div>
+      <div class="detail"><b>Local app data &amp; security</b><span>Saved local database/settings, App PIN state, biometric lock state and scheduled reminders are removed during deletion.</span></div>
+    </div>
+
+    <h2>Need help or cannot open the app?</h2>
+    <p>Send an account deletion request from the email address registered with Expense Mate. Include “Expense Mate Account Deletion” in the subject line.</p>
+    <a class="action" id="emailRequest" href="mailto:innovexa.technologies01@gmail.com?subject=Expense%20Mate%20Account%20Deletion&amp;body=Please%20delete%20my%20Expense%20Mate%20account.%0A%0ARegistered%20email%3A%20">Request deletion by email</a>
+    <p>In-app deletion takes effect immediately. Email requests are verified using your registered email address and completed within <b>7 business days</b>. No personal or financial records are kept after deletion, except minimal security or legal records required by law (purged within 30 days).</p>
+
+    <h2>Before you delete</h2>
+    <ul>
+      <li>Export or save any records you want to keep. Deletion cannot be undone.</li>
+      <li>Reminders and notifications will stop after the account is removed.</li>
+      <li>Deleting the app without completing account deletion does not necessarily delete your cloud account.</li>
+    </ul>
+
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="term.html">Terms &amp; Conditions</a>
+    </div>
+  </article>
+</main>
+
+<footer>© <span id="yr">2026</span> <span data-bind="developer">Innovexa Technologies</span>. All rights reserved.</footer>
+
+<script>
+const CONFIG = {
+  appName: 'Expense Mate',
+  developer: 'Innovexa Technologies',
+  email: 'innovexa.technologies01@gmail.com',
+  updated: '16 December 2026'
+};
+document.querySelectorAll('[data-bind]').forEach(el => {
+  const v = CONFIG[el.dataset.bind]; if (v) el.textContent = v;
+});
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+const root = document.documentElement, tbtn = document.getElementById('theme');
+let saved = null; try { saved = localStorage.getItem('em-theme'); } catch (e) {}
+const dark0 = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+function setTheme(d) {
+  root.dataset.theme = d ? 'dark' : 'light'; tbtn.textContent = d ? '☀️' : '🌙';
+  try { localStorage.setItem('em-theme', d ? 'dark' : 'light'); } catch (e) {}
+}
+setTheme(dark0);
+tbtn.onclick = () => setTheme(root.dataset.theme !== 'dark');
+</script>
+</body>
+</html>
